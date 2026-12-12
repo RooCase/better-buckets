@@ -1,0 +1,12 @@
+{
+  "name": "Better Buckets",
+  "short_name": "Buckets",
+  "description": "Tap when you pass a holiday bell ringer; give to an LGBTQ+-affirming charity instead.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf7ff",
+  "theme_color": "#7b2cbf",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }],
+  "shortcuts": [{ "name": "Log a tap", "url": "./?tap" }]
+}
