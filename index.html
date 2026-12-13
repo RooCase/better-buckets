@@ -35,10 +35,11 @@
 
   <section class="card">
     <button id="settleBtn" class="primary" disabled>Give now</button>
-    <p class="hint">Opens the charity's donation page with your total. Once you've paid, come back and confirm so your tally resets.</p>
+    <p class="hint" id="settleHint">Opens Every.org with your total filled in. Pay with card, Apple Pay, PayPal, Venmo or bank, and your tally clears once the donation goes through.</p>
+    <p id="pendingNote" class="hint pending" hidden></p>
     <div id="confirmRow" class="row" hidden>
-      <button id="confirmBtn" class="primary">I donated it</button>
-      <button id="cancelBtn" class="secondary">Not yet</button>
+      <button id="confirmBtn" class="secondary">I donated it</button>
+      <button id="cancelBtn" class="secondary">I didn't</button>
     </div>
   </section>
 
@@ -52,7 +53,7 @@
     </label>
     <div id="customFields" hidden>
       <label>Name <input id="customName" type="text" placeholder="My local LGBTQ+ center"></label>
-      <label>Donation page URL <input id="customUrl" type="url" placeholder="https://..."></label>
+      <label>Every.org link, EIN, or donation page URL <input id="customUrl" type="text" inputmode="url" placeholder="every.org/my-local-center or 12-3456789"></label>
     </div>
     <p id="charityBlurb" class="hint"></p>
     <label class="check"><input id="hapticInput" type="checkbox"> Vibrate on tap</label>
@@ -72,6 +73,7 @@
   <p>Data stays on this device. Not affiliated with any charity listed.</p>
 </footer>
 
+<script src="config.js"></script>
 <script src="charities.js"></script>
 <script src="app.js"></script>
 </body>

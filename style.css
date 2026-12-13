@@ -59,3 +59,4 @@ input[type=number], input[type=text], input[type=url], select {
 .tag { font-size: .75rem; padding: 2px 8px; border-radius: 99px; background: #ffe8a3; color: #5c4400; }
 .tag.paid { background: #c8f0d2; color: #135c2a; }
 footer { text-align: center; color: var(--muted); font-size: .8rem; }
+.pending { color: var(--fg); font-weight: 600; }

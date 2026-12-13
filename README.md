@@ -7,9 +7,15 @@ Every time you walk past a red kettle bell ringer this holiday season, tap one b
 1. Open the app on your phone and **Add to Home Screen**.
 2. In **Settings**, pick an amount per tap and a charity (or enter your own).
 3. Pass a kettle, tap the bell.
-4. When you're ready, hit **Give $X now**. The total is copied to your clipboard and the charity's donation page opens. Pay there, come back, tap **I donated it**, and your tally resets.
+4. When you're ready, hit **Give $X now**. Every.org opens with the charity and your total filled in. Pay with card, Apple Pay, PayPal, Venmo or bank. Once Every.org confirms the donation, your tally clears on its own.
+
+Every.org handles the payment, passes it to the charity and sends you a tax receipt. Confirmation comes from a small webhook relay in `/worker`; see [docs/payments.md](docs/payments.md) to set it up. Without it, the app marks the gift given when Every.org sends you back, or you confirm by hand.
 
 Taps are batched on purpose: card processing fees eat a big share of a $5 donation, so one $60 gift at the end of December does more good than twelve $5 ones.
+
+## Reminders near stores
+
+See [docs/reminders.md](docs/reminders.md) for iPhone Shortcuts and Android Tasker setups that nudge you when you arrive at a store.
 
 ## One-press logging
 
@@ -31,7 +37,7 @@ Edit `charities.js` to add more.
 
 ## Privacy
 
-No accounts, no server, no tracking. Everything lives in your browser's local storage on your device. Export to CSV from **History** if you want a record for taxes.
+No accounts and no tracking. Your taps and history live in your browser's local storage on your device. The optional Worker keeps only a donation id, amount, charity name and date for 120 days; it never stores your name or email. Export to CSV from **History** if you want a record for taxes.
 
 ## Running it
 
@@ -41,6 +47,6 @@ Hosting: every push to `main` deploys to GitHub Pages through `.github/workflows
 
 ## Ideas for later
 
-- Truly automatic payment through a donation API (e.g. Every.org or Stripe), which needs a small backend
-- Geofence reminders near stores during kettle season
+- Native app with built-in store geofencing
+- Crowd-reported kettle locations
 - Shared team totals

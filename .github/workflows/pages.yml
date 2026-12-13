@@ -26,7 +26,7 @@ jobs:
       - name: Bundle site
         run: |
           mkdir _site
-          cp index.html app.js charities.js style.css sw.js icon.svg manifest.webmanifest .nojekyll _site/
+          cp index.html *.js style.css icon.svg manifest.webmanifest .nojekyll _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
