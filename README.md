@@ -35,7 +35,9 @@ No accounts, no server, no tracking. Everything lives in your browser's local st
 
 ## Running it
 
-It's a static site with no build step. Serve the folder with anything (`python3 -m http.server`) or turn on GitHub Pages for the repo. A service worker caches it for offline use.
+It's a static site with no build step. Locally: `python3 -m http.server`, then open http://localhost:8000.
+
+Hosting: every push to `main` deploys to GitHub Pages through `.github/workflows/pages.yml`. One-time setup: **Settings → Pages → Source: GitHub Actions**. The site lands at `https://roocase.github.io/better-buckets/`. A service worker caches it for offline use.
 
 ## Ideas for later
 
